@@ -34,7 +34,7 @@ http://191.97.15.251:8000/play/a03b/index.m3u8
 #EXTINF:0 type="stream" tvg-id="Studio Universal" tvg-logo="https://eguquin66.github.io/tv/Logos/Studio%20Universal.png" audio-track="es", Studio Universal
 http://191.97.61.32:8000/play/a0br/index.m3u8
 #EXTINF:0 type="stream" tvg-id="TCM" tvg-logo="https://eguquin66.github.io/tv/Logos/TCM.png" audio-track="es", TCM
-http://190.14.248.42:8000/play/a030/index.m3u8
+http://181.225.190.242:8000/play/a02z
 #EXTINF:0 type="stream" tvg-id="TNT" tvg-logo="https://eguquin66.github.io/tv/Logos/TNT.png" audio-track="es", TNT
 http://191.97.59.33:8000/play/a08j/index.m3u8
 #EXTINF:0 type="stream" tvg-id="TNT Series" tvg-logo="https://eguquin66.github.io/tv/Logos/TNT%20Series.png" audio-track="es", TNT Series
