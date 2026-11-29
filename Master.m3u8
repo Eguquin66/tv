@@ -10,7 +10,7 @@ http://191.97.14.162:8000/play/a01r/index.m3u8
 #EXTINF:0 type="stream" tvg-id="Cinecanal" tvg-logo="https://eguquin66.github.io/tv/Logos/Cinecanal.png" audio-track="es", Cinecanal
 http://191.97.59.33:8000/play/a07a/index.m3u8
 #EXTINF:0 type="stream" tvg-id="Cinemax" tvg-logo="https://eguquin66.github.io/tv/Logos/Cinemax.png" audio-track="es", Cinemax
-http://186.148.196.67:8900/play/a09r
+http://186.148.175.138:8000/play/a05p
 #EXTINF:0 type="stream" tvg-id="Comedy Central" tvg-logo="https://eguquin66.github.io/tv/Logos/Comedy%20Central.png" audio-track="es", Comedy Central
 http://191.97.61.32:8000/play/a05u/index.m3u8
 #EXTINF:0 type="stream" tvg-id="DePelicula" tvg-logo="https://eguquin66.github.io/tv/Logos/DePelicula.png" audio-track="es", DePelicula
