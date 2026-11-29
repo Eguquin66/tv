@@ -14,7 +14,7 @@ http://186.148.175.138:8000/play/a05p
 #EXTINF:0 type="stream" tvg-id="Comedy Central" tvg-logo="https://eguquin66.github.io/tv/Logos/Comedy%20Central.png" audio-track="es", Comedy Central
 http://191.97.61.32:8000/play/a05u/index.m3u8
 #EXTINF:0 type="stream" tvg-id="DePelicula" tvg-logo="https://eguquin66.github.io/tv/Logos/DePelicula.png" audio-track="es", DePelicula
-http://190.14.231.165:8000/play/a05i/index.m3u8
+http://181.225.190.242:8000/play/a015
 #EXTINF:0 type="stream" tvg-id="DHE" tvg-logo="https://eguquin66.github.io/tv/Logos/DHE.png" audio-track="es", DHE
 http://191.97.61.32:8000/play/a05e/index.m3u8
 #EXTINF:0 type="stream" tvg-id="Golden" tvg-logo="https://eguquin66.github.io/tv/Logos/Golden.png" audio-track="es", Golden
