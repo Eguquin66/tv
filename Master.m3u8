@@ -78,7 +78,7 @@ http://191.97.59.33:8000/play/a094/index.m3u8
 #EXTINF:0 type="stream" tvg-id="ESPN Premium" tvg-logo="https://eguquin66.github.io/tv/Logos/ESPN%20Premium.png" audio-track="es", ESPN Premium
 http://191.97.61.32:8000/play/a0a1/index.m3u8
 #EXTINF:0 type="stream" tvg-id="L1 MAX" tvg-logo="https://eguquin66.github.io/tv/Logos/L1%20MAX.png" audio-track="es", L1 MAX
-http://38.87.224.20:2220/play/a001/index.m3u8
+http://191.97.59.33:8000/play/a0bb/index.m3u8
 #EXTINF:0 type="stream" tvg-id="L1" tvg-logo="https://eguquin66.github.io/tv/Logos/L1.png" audio-track="es", L1
 http://191.97.61.32:8000/play/a0eu/index.m3u8
 #EXTINF:0 type="stream" tvg-id="TNT Sports Premium" tvg-logo="https://eguquin66.github.io/tv/Logos/TNT%20Sports%20Premium.png" audio-track="es", TNT Sports Premium
